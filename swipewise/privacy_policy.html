@@ -11,12 +11,13 @@
 
    <h1>SwipeWise Privacy Policy</h1>
 
-   <p><em>Last updated: 2026-10-28.</em></p>
+   <p><em>Last updated: 2026-11-26.</em></p>
 
    <p>SwipeWise tells you which of your credit cards to use where. It works without an account,
       and your wallet is stored locally unless you enable backup or use optional account features.
-      Nearby search, travel detection, fonts, images and Firebase diagnostics can also make network
-      requests, as described below. There is no advertising or tracking of what you view or tap,
+      Nearby search, travel detection, fonts, images, Firebase diagnostics and optional store-alert
+      diagnostics can also make network requests, as described below. There is no advertising or tracking of what you
+      view or tap,
       and nothing is sold or shared for marketing. The free app has no bank connection.</p>
 
    <h2>What stays on your phone</h2>
@@ -58,8 +59,9 @@
       refresh. And the lists of shops returned for areas you have looked in, kept so the app does
       not ask for the same area twice; that cache holds at most 200 areas and drops anything older
       than a week. Neither is uploaded as location history, and both go when you uninstall.
-      On-device arrival diagnostics can also record store names, event times, activity state and
-      location accuracy to troubleshoot notifications; these logs are not attached to crash reports.</p>
+      Optional store-alert diagnostics are described under <em>Store-alert diagnostics</em>
+      below and never include
+      coordinates or store names.</p>
 
    <p>Foreign-travel mode checks whether you are abroad so recommendations can account for foreign
       transaction fees. The app may pass your <strong>precise coordinate to Android's OS geocoder</strong>,
@@ -99,6 +101,43 @@
       wallet or location data. Reports are tied to an installation rather than your sign-in account, and
       they expire on Google's schedule, typically within 90 days.</p>
 
+   <h2>Store-alert diagnostics</h2>
+
+   <p>To fix and improve store alerts, and for no other purpose, the app shares minimized
+      diagnostics in the background while the <em>Share store-alert diagnostics</em> setting in
+      Profile is on. During setup the app asks whether you would like to share them; on
+      installations set up before that question existed, sharing is on by default. You can switch it
+      off at any time. Store alerts work either way.
+   </p>
+
+   <ul>
+      <li><strong>Collected:</strong> alert timing, coarse location-quality buckets,
+         motion-derived outcomes (for example that an alert was held back because you appeared to
+         be driving), Android capability states (notifications, permissions, battery and
+         background restrictions), app build, a manufacturer category, Android version and
+         optional fixed-choice feedback.</li>
+      <li><strong>Not collected:</strong> coordinates, store or place names or IDs, routes,
+         account, installation or advertising IDs, cards or rewards, free text and raw logs.</li>
+      <li><strong>On your phone:</strong> pending content is kept for up to 48 hours, then
+         discarded.</li>
+      <li><strong>On our servers:</strong> a sent report expires 90 days after we receive it;
+         normal cleanup can take up to one more hour. Our database provider's recovery history
+         may keep deleted data separately for a limited time; it is never restored into normal
+         service.</li>
+      <li><strong>Not linked to you:</strong> reports are not tied to your sign-in account. Uploads
+         are authorized by app attestation (Firebase App Check), not by your identity. They are not
+         used for advertising or to track you.</li>
+   </ul>
+
+   <p><strong>Your controls.</strong> Switching sharing off stops new recording and uploads and
+      discards pending content. Signing out also clears pending content; an off choice stays off. <em>Delete sent diagnostics</em> in Profile asks our server to
+      delete reports you already sent; it works even when sharing is off or you are signed out.
+      Data already transmitted cannot be unsent, and deletion is carried out by the server, so it
+      depends on the request reaching it. <em>Report an issue</em> can send a single feedback report
+      while automatic sharing is off; it contains no earlier history and does not turn sharing on.</p>
+
+   <p>Firebase Crashlytics, above, is separate: it is not controlled by this setting.</p>
+
    <h2>Who else receives data</h2>
 
    <ul>
@@ -106,9 +145,10 @@
          if the OS geocoder uses Google; sign-in if you sign in; crash and diagnostic reports,
          installation identifiers and session starts; font requests through Google Fonts.
          See <a href="https://policies.google.com/privacy">Google's privacy policy</a> and
-         <a href="https://firebase.google.com/support/privacy">Firebase's</a>.</li>
-      <li><strong>Cloudflare</strong> — hosts our services and the database holding your account
-         and your backup.</li>
+         <a href="https://firebase.google.com/support/privacy">Firebase's</a>.
+      </li>
+      <li><strong>Cloudflare</strong> — hosts our services, the database holding your account
+         and your backup, and a separate database holding store-alert diagnostics if you share them.</li>
       <li><strong>Our bank-data provider</strong> — only if you connect a bank, as above.</li>
       <li><strong>Card-image hosts</strong> — card art may load from issuer websites or CDNs,
          or from our catalog service, and may then be cached on your phone. Font and image hosts
@@ -184,21 +224,25 @@
 
    <p><strong>If you no longer have the app:</strong> email
       <a href="mailto:jacobceles@gmail.com">jacobceles@gmail.com</a> from the address you signed
-      in with. Requests are completed within 30 days.</p>
+      in with. Requests are completed within 30 days.
+   </p>
 
    <p>Switching backup off stops further uploads but keeps the copy already stored, so you can
       still restore it; deleting your account is what erases it. Crash reports cannot be traced to
-      you and expire on their own. Two things belong to the phone rather than to your account and
-      so are not cleared from it by deleting the account: your muted stores — the backed-up copy
-      is erased, the one on the device is kept — and the cached lists of nearby shops, which never
-      left your phone. Uninstalling removes both. Full details are on the
-      <a href="delete_account.html">account deletion page</a>.</p>
+      you and expire on their own. Store-alert diagnostics are not tied to your account either, so
+      deleting the account does not delete them: use <em>Delete sent diagnostics</em> in Profile,
+      or wait for the 90-day expiry. Deleting the account also clears
+      pending diagnostics on the phone. On the phone it also clears your muted stores and other
+      store-alert settings, as signing out does. The cached lists of nearby shops, which never left
+      your phone, are kept until you uninstall. Full details are on the
+      <a href="delete_account.html">account deletion page</a>.
+   </p>
 
    <h2>Security</h2>
 
    <p>Requests to our own services travel over encrypted connections. Requests that touch your account
-      are authenticated as you, so an account can only reach its own data. Nearby search uses app
-      attestation rather than requiring sign-in; public catalog downloads do not identify you as an
+      are authenticated as you, so an account can only reach its own data. Nearby search and store-alert
+      diagnostics use app attestation rather than requiring sign-in; public catalog downloads do not identify you as an
       account holder.</p>
 
    <h2>Children</h2>
@@ -214,7 +258,8 @@
    <h2>Contact</h2>
 
    <p><a href="mailto:jacobceles@gmail.com">jacobceles@gmail.com</a>, or open an issue at
-      <a href="https://github.com/jacobceles/swipewise">github.com/jacobceles/swipewise</a>.</p>
+      <a href="https://github.com/jacobceles/swipewise">github.com/jacobceles/swipewise</a>.
+   </p>
 
 </body>
 
