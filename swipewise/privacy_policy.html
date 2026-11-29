@@ -11,12 +11,12 @@
 
    <h1>SwipeWise Privacy Policy</h1>
 
-   <p><em>Last updated: 2026-11-28.</em></p>
+   <p><em>Last updated: 2026-11-29.</em></p>
 
    <p>SwipeWise tells you which of your credit cards to use where. It works without an account,
       and your wallet is stored locally unless you enable backup or use optional account features.
-      Nearby search, travel detection, fonts, images, Firebase diagnostics and optional store-alert
-      diagnostics can also make network requests, as described below. There is no advertising or tracking of what you
+      Nearby search, travel detection, fonts, images, Firebase diagnostics, a daily app health check
+      and optional store-alert diagnostics can also make network requests, as described below. There is no advertising or tracking of what you
       view or tap,
       and nothing is sold or shared for marketing. The free app has no bank connection.</p>
 
@@ -58,7 +58,7 @@
       up — so the app can tell when you have left that area; it is overwritten each time alerts
       refresh. And the lists of shops returned for areas you have looked in, kept so the app does
       not ask for the same area twice; that cache holds at most 200 areas and drops anything older
-      than a week. Neither is uploaded as location history, and both go when you uninstall.
+      than a week. Neither is uploaded as location history; both are cleared when you sign out or uninstall.
       Optional store-alert diagnostics are described under <em>Store-alert diagnostics</em>
       below and never include
       coordinates or store names.</p>
@@ -101,6 +101,27 @@
       wallet or location data. Reports are tied to an installation rather than your sign-in account, and
       they expire on Google's schedule, typically within 90 days.</p>
 
+   <h2>Daily app health check</h2>
+
+   <p>Once a day the app sends a short health check so we can see when store alerts cannot work,
+      for example because notifications or background location were turned off, or Android is
+      restricting the app. It runs on a fixed daily schedule that does not depend on what you do or
+      where you go, and it is sent whether or not <em>Share alert reports</em> is on.</p>
+
+   <ul>
+      <li><strong>Collected:</strong> app build, Android version, a manufacturer category, and the
+         on/off state of what store alerts rely on: notifications, location access (while using or
+         all the time, precise or approximate), physical activity, alarms &amp; reminders, battery
+         saver and battery restrictions, and whether store areas are currently registered.</li>
+      <li><strong>Not collected:</strong> location or coordinates, store or place names, visits,
+         alerts or their timing, your cards or wallet, account, installation or advertising IDs,
+         and anything you type.</li>
+      <li><strong>On our servers:</strong> each check expires 90 days after we receive it.</li>
+      <li><strong>Not linked to you:</strong> checks are not tied to your sign-in account or to an
+         installation, and are authorized by app attestation (Firebase App Check), not by your
+         identity.</li>
+   </ul>
+
    <h2>Store-alert diagnostics</h2>
 
    <p>To fix and improve store alerts, and for no other purpose, the app shares minimized
@@ -138,7 +159,8 @@
       depends on the request reaching it. <em>Report a problem</em> can send a single feedback report
       while automatic sharing is off; it contains no earlier history and does not turn sharing on.</p>
 
-   <p>Firebase Crashlytics, above, is separate: it is not controlled by this setting.</p>
+   <p>Firebase Crashlytics and the daily app health check, above, are separate: neither is
+      controlled by this setting.</p>
 
    <h2>Who else receives data</h2>
 
@@ -150,7 +172,8 @@
          <a href="https://firebase.google.com/support/privacy">Firebase's</a>.
       </li>
       <li><strong>Cloudflare</strong> — hosts our services, the database holding your account
-         and your backup, and a separate database holding store-alert diagnostics if you share them.</li>
+         and your backup, and a separate database holding daily app health checks and store-alert
+         diagnostics if you share them.</li>
       <li><strong>Our bank-data provider</strong> — only if you connect a bank, as above.</li>
       <li><strong>Card-image hosts</strong> — card art may load from issuer websites or CDNs,
          or from our catalog service, and may then be cached on your phone. Font and image hosts
@@ -231,12 +254,12 @@
 
    <p>Switching backup off stops further uploads but keeps the copy already stored, so you can
       still restore it; deleting your account is what erases it. Crash reports cannot be traced to
-      you and expire on their own. Store-alert diagnostics are not tied to your account either, so
+      you and expire on their own, and so do daily app health checks, which carry nothing that could
+      identify you or your phone. Store-alert diagnostics are not tied to your account either, so
       deleting the account does not delete them: use <em>Delete sent reports</em> in Profile → <em>Improve store alerts</em>,
       or wait for the 90-day expiry. Deleting the account also clears
       pending diagnostics on the phone. On the phone it also clears your muted stores and other
-      store-alert settings, as signing out does. The cached lists of nearby shops, which never left
-      your phone, are kept until you uninstall. Full details are on the
+      store-alert settings and the cached lists of nearby shops, as signing out does. Full details are on the
       <a href="delete_account.html">account deletion page</a>.
    </p>
 
