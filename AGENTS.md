@@ -1,7 +1,7 @@
 # AGENTS.md: personal website
 
 Jekyll site served by GitHub Pages. **This repo is public, and a push to the default branch publishes the
-site.** Never push; the owner publishes.
+site.** Build and check the pages locally before pushing; after pushing, watch the Pages build to the end.
 
 ## Commands
 ```bash
