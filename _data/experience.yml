@@ -26,7 +26,7 @@
   url: https://www.nike.com/in/
   time: Oct 2018 - Dec 2020
   position: Big Data Engineer (Infosys Consultant)
-  summary: Built data pipelines with SQL, Python and Airflow, plus tools to monitor and audit them.
+  summary: Built data pipelines with PySpark, SQL, Python and Airflow, plus tools to monitor and audit them.
 
 - company: Infosys
   url: https://www.infosys.com/
