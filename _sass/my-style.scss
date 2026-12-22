@@ -28,82 +28,22 @@
 }
 
 // Skills
-.row {
-    display: flex;
-    flex-wrap: wrap;
-    margin-right: -15px;
-    margin-left: -15px
-}
+.skill-list {
+    max-width: 700px;
+    margin: 0 auto 30px auto;
 
-.col-md-6 {
-    position: relative;
-    width: 100%;
-    min-height: 1px;
-    padding-right: 15px;
-    padding-left: 15px
-}
+    dt {
+        font-weight: 700;
 
-@media (min-width:768px) {
-    .col-md-6 {
-        flex: 0 0 50%;
-        max-width: 50%
+        // The theme adds a colon after each term.
+        &::after {
+            content: none;
+        }
     }
-}
 
-.skill-body {
-	flex: 1 1 auto;
-	min-height: 1px;
-	padding: 0rem 1.25rem 0rem 1.25rem;
-}
-
-.progress-container {
-  position: relative;
-  margin-bottom: 20px;
-  font-size: 18px;
-}
-
-.progress-container + .progress-container,
-.progress-container ~ .progress-container {
-  margin-top: 15px;
-}
-
-.progress-bar {
-    height: 5px;
-    line-height: 1rem;
-    color: #fff;
-    background-color: #007bff;
-    transition: width .6s ease
-}
-
-.progress-container.progress-primary .progress {
-  background: #3a4149;
-}
-
-.progress-container.progress-primary .progress-bar {
-  background: #68c3a3;
-}
-
-.progress-container.progress-primary .progress-value,
-.progress-container.progress-primary .progress-badge {
-  color: rgb(204, 204, 204);
-}
-
-.progress-container .progress {
-  height: 1px;
-  border-radius: 0;
-  box-shadow: none;
-  background: rgba(222, 222, 222, 0.8);
-  margin-top: 14px;
-  height: 5px;
-  font-size: 18px;
-}
-
-.progress-container .progress .progress-value {
-  position: absolute;
-  top: 2px;
-  right: 0;
-  color: #888;
-  font-size: 0.8571em;
+    dd {
+        margin: 0 0 15px 0;
+    }
 }
 
 // Experience
