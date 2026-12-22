@@ -1,11 +1,14 @@
 - group: Languages
   skills: Python, SQL, Java, HTML, CSS
 
+- group: Architecture
+  skills: System design, Microservices, Event-driven architecture, API design, Medallion architecture
+
 - group: Data
-  skills: Spark/PySpark, Kafka, Airflow, Hadoop, Hive, Trino, Pandas, Polars, OpenMetadata
+  skills: Spark/PySpark, Spark Structured Streaming, Kafka, Airflow, Hadoop, Hive, Trino, Pandas, Polars, lakeFS, OpenMetadata
 
 - group: Cloud and DevOps
-  skills: AWS (EKS, EMR, S3, MSK, Lambda), Kubernetes, Docker, CI/CD
+  skills: AWS (EKS, EMR, S3, MSK, Lambda, ElastiCache, SNS, SQS), Kubernetes, Docker, CI/CD
 
 - group: Databases
   skills: PostgreSQL, Redshift, MySQL, MongoDB
@@ -14,4 +17,4 @@
   skills: FastAPI, Flask, Android, Firebase
 
 - group: AI and ML
-  skills: Generative AI, AI agents, Amazon Bedrock, SageMaker, NLP
+  skills: Generative AI, AI agents, Amazon Bedrock, SageMaker, NLP, Prompt engineering
