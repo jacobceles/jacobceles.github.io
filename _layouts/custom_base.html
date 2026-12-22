@@ -17,7 +17,6 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
       <meta http-equiv="x-ua-compatible" content="ie=edge">
-      <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://unpkg.com https://code.jquery.com https://cdn.jsdelivr.net https://stackpath.bootstrapcdn.com https://cdnjs.cloudflare.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://github.com; connect-src 'self'; object-src 'none'; frame-src 'self';">
       <!-- ⚡ Bolt Optimization: Preload critical LCP images to improve performance -->
       <link rel="preload" as="image" href="{{ site.accent_image }}" fetchpriority="high">
       <link rel="preload" as="image" href="{{ site.logo }}" fetchpriority="high">
@@ -29,7 +28,7 @@
       <meta property="og:locale" content="en" />
       <meta name="description" content="Big Data Engineer by day; Android developer by night. I like to keep myself updated with everything tech. Serial binge watcher whose first love is food!" />
       <meta property="og:description" content="Big Data Engineer by day; Android developer by night. I like to keep myself updated with everything tech. Serial binge watcher whose first love is food!" />
-      <link rel="canonical" href="https://jacobcelestine.com/" />
+      <link rel="canonical" href="{{ page.url | absolute_url }}" />
       <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
       <meta property="og:site_name" content="Jacob Celestine" />
       <meta property="og:image" content="https://jacobcelestine.com/assets/icons/profile_icon.png" />
