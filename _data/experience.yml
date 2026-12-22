@@ -1,32 +1,44 @@
 - company: Veeva Systems
   url: https://www.veeva.com/products/opendata/
-  time: Apr 2025 - Present
-  position: Senior Software Engineer, OpenData US
+  time: Apr 2026 - Present
+  position: Senior Engineer, OpenData US
+  summary: Working across data, platform and software engineering, with some DevOps, to build and run the systems behind OpenData US.
+
+- company: Veeva Systems
+  url: https://www.veeva.com/products/opendata/
+  time: Apr 2025 - Apr 2026
+  position: Software Engineer, OpenData
+  summary: Helped design and launch a new data and application platform, including its APIs, backend services and CI/CD.
   
 - company: Veeva Systems
   url: https://www.veeva.com/products/opendata/
   time: Jan 2023 - Apr 2025
   position: Data Engineer
+  summary: Built Spark and SQL pipelines for OpenData products, plus the quality checks that keep the data reliable.
 
 - company: Rutgers University
   url: https://comminfo.rutgers.edu/
   time: Sep 2021 - Dec 2022
   position: Research Associate
+  summary: Explored large labor and media datasets using PySpark, Redshift and natural language processing.
 
 - company: Nike
   url: https://www.nike.com/in/
   time: Oct 2018 - Dec 2020
   position: Big Data Engineer (Infosys Consultant)
+  summary: Built data pipelines with SQL, Python and Airflow, plus tools to monitor and audit them.
 
 - company: Infosys
   url: https://www.infosys.com/
   time: Dec 2017 - Jan 2021
   position: Technology Analyst
+  summary: Analyzed and transformed datasets, and automated internal projects with Python and shell scripts.
 
 - company: Agrima Infotech
   url: https://www.linkedin.com/company/agrima-infotech-pvt-ltd/
   time: July 2017 - Dec 2017
   position: Machine Learning Engineer
+  summary: Built a food classifier with scikit-learn and a chatbot with Dialogflow.
 
 - company: Legna Studios
   url: https://www.facebook.com/legnastudios/

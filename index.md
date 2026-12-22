@@ -9,7 +9,7 @@ title: About
 # Write a short (~150 characters) description of each blog post.
 # This description is used to preview the page on search engines, social media, etc.
 description: >
-  Big Data Engineer by day; Android developer by night.<br>
+  Senior engineer by day; Android developer by night.<br>
   I like to keep myself updated with everything tech.<br>
   Serial binge watcher whose first love is food!
 
@@ -32,7 +32,7 @@ Hmm, if I were to narrow it down, I would say there are two basic things which g
 
 Back in college I journeyed through most technologies (Web development, Android development, Machine learning and more), to find a true passion, and finally after 5 years of messing around, I realized that I am just another guy who likes building things, truly an Engineer. 
 
-Out of the languages I have learned, my favourite would be Python. Working as a Senior Software Engineer on OpenData US at Veeva at the moment. I do a bit of Android development in my free time, mostly because I like designing UIs. I would say my expertise lies in Enterprise level Data Analytics and Designing and Building of data flow pipelines.
+Out of the languages I have learned, my favourite would be Python. I'm a Senior Engineer on OpenData US at Veeva, and my work is a real mix: data engineering, platform engineering, software engineering and a little DevOps. One day that's Spark pipelines, another it's backend services or getting things running on Kubernetes. I do a bit of Android development in my free time, mostly because I like designing UIs.
 
 When I'm not doing anything tech, I like to spend my time visiting new Brew Pubs and trying out all kinds of foods. If I'm not doing that I am probably watching a new TV series. Pop and Jazz are my two favourite music genres, and my favourite YouTubers are [MKBHD] and [Mrinal].
 
