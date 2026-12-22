@@ -4,3 +4,7 @@ assets/.DS_Store
 vendor/bundle/
 vendor/
 _site/
+.jekyll-cache/
+.sass-cache/
+server.log
+.openchamber/
