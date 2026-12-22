@@ -38,6 +38,9 @@ keywords:              []
 # It also used by the `jekyll-seo-tag` plugin.
 logo:                  /assets/icons/profile_icon.png
 
+# Icon used when the site is added to an iOS home screen.
+apple_touch_icon:      /assets/icons/icon-192x192.png
+
 # This should be the same author as first entry in `_data/authors.yml`.
 author:
   name:                Jacob Celestine
@@ -246,7 +249,6 @@ exclude:
   - package.json
   - package-lock.json
   - webpack.config.js
-  - assets/js/*.test.js
   - "*.gemspec"
   - _js
   - _plugins
@@ -261,6 +263,7 @@ include:
 plugins:
   - jekyll-default-layout
   - jekyll-feed
+  - jekyll-include-cache
   - jekyll-optional-front-matter
   - jekyll-paginate
   - jekyll-readme-index
@@ -274,7 +277,7 @@ plugins:
 # ---------------------------------------------------------------------------------------
 
 # theme: jekyll-theme-hydejack
-remote_theme: qwtel/hydejack@v8.5.0
+remote_theme: hydecorp/hydejack@v9.2.1
 
 # SEO Tag
 # ---------------------------------------------------------------------------------------
@@ -328,10 +331,6 @@ titles_from_headings:
 
 kramdown:
   footnote_backlink:   '&#x21a9;&#xfe0e;'
-  math_engine:         mathjax
-  math_engine_opts:
-    preview:           true
-    preview_as_code:   true
 
 compress_html:
   comments:            ["<!-- ", " -->"]

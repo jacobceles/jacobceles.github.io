@@ -1,43 +1,34 @@
 ---
-layout: custom_base
+layout: base
 ---
-            <article class="page" role="article">
+            <article class="page mb6" role="article">
                <header>
                   <h1 class="page-title">Some Things I've Built</h1>
                   <div class="hr pb0"></div>
                </header>
-               <div class="card-columns m-3 mt-5">
+               <div class="card-columns">
                {% for _ in site.data.projects %}
                {% assign project = _.project %}
-               {%- assign project_name  = project.name -%}
-               {%- assign project_img   = project.image -%}
-               {%- assign project_desc  = project.description -%}
-               {%- assign project_tools = project.tools -%}
-               {%- assign project_url = project.external_url -%}
-               <div class="wow animated fadeIn" data-wow-delay=".15s">
-                  <div class="project card text-dark">
-                     {%- if project_img -%}
-                     <!-- ⚡ Bolt Optimization: Added loading="lazy" to defer offscreen images and reduce initial page load -->
-                     <img id="{{ project_name }}-img" class="card-img-top" src="{{ project_img }}" alt="{{ project_name }}" loading="lazy" />
+                  <div class="project card">
+                     {%- if project.image -%}
+                     <img class="card-img-top" src="{{ project.image }}" alt="{{ project.name }}" loading="lazy" />
                      {%- endif -%}
                      <div class="card-body">
-                        <h4 id="{{ project_name }}-name" class="card-title">
-                           {%- if project_url -%}
-                           <a href="{{ project_url }}" target="_blank" rel="noopener noreferrer">
-                           {%- endif -%}
-                           {{ project_name }}
-                           {%- if project_url -%}
-                           </a>
+                        <h4 class="card-title">
+                           {%- if project.external_url -%}
+                           <a href="{{ project.external_url }}" target="_blank" rel="noopener noreferrer">{{ project.name }}</a>
+                           {%- else -%}
+                           {{ project.name }}
                            {%- endif -%}
                         </h4>
-                        <h6 id="{{ project_name }}-desc" class="card-text">{{ project_desc }}</h6>
-                        <p id="{{ project_name }}-tools" class="card-text">
-                           {%- for tool in project_tools -%}
-                           <span class="badge badge-pill text-primary border border-primary ml-1">{{ tool }}</span>
+                        <h6 class="card-text">{{ project.description }}</h6>
+                        <p class="card-text">
+                           {%- for tool in project.tools -%}
+                           <span class="badge">{{ tool }}</span>
                            {%- endfor -%}
                         </p>
                      </div>
                   </div>
-                  {% endfor %}
+               {% endfor %}
                </div>
             </article>
